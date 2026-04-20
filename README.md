@@ -1,6 +1,13 @@
 # appicon-server
 
+[![license](https://img.shields.io/github/license/crazyma99/appicon-server.svg)](https://github.com/crazyma99/appicon-server/blob/master/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/crazyma99/appicon-server.svg?style=social)](https://github.com/crazyma99/appicon-server)
+[![node](https://img.shields.io/node/v/appicon-cli.svg)](https://nodejs.org)
+![GitHub Template](https://img.shields.io/badge/use%20this-template-blue)
+
 > 🎨 Custom icon API server for [appicon-cli](https://github.com/crazyma99/appicon-cli) — a self-hosted app icon library with Web UI management console.
+
+📖 **Documentation**: [https://crazyma99.github.io/appicon-cli-docs/](https://crazyma99.github.io/appicon-cli-docs/)
 
 [English](#english) | [中文](#中文)
 
