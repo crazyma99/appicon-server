@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+public/
+web/dist/
+web/node_modules/
+*.tgz
+.DS_Store
